@@ -1,0 +1,14 @@
+{
+  "test1": {
+    "depart_loc": "New Delhi",
+    "des_loc": "Mumbai",
+    "depart_date": "28-03-2026",
+    "n_stops": "1 Stop"
+  },
+  "test2": {
+    "depart_loc": "BLR",
+    "des_loc": "NYC",
+    "depart_date": "28-03-2026",
+    "n_stops": "2 Stops"
+  }
+}
